@@ -1,0 +1,75 @@
+[project]
+name = "pulsarpenguin"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["dateparser>=1.2.2", "polars>=1.32.2"]
+
+
+[tool.ruff]
+preview = true
+
+
+[tool.ruff.lint]
+extend-select = ["I"]
+extend-safe-fixes = ["F401"]
+select = [
+  "F",
+  "E",
+  "W",
+  "C90",
+  "I",
+  "N",
+  "UP",
+  "YTT",
+  "ASYNC",
+  "ASYNC1",
+  "S",
+  "FBT",
+  "B",
+  "A",
+  "C4",
+  "DTZ",
+  "T10",
+  "DJ",
+  "EM",
+  "EXE",
+  "FA",
+  "ISC",
+  "ICN",
+  "LOG",
+  "G",
+  "INP",
+  "PIE",
+  "T20",
+  "PYI",
+  "PT",
+  "Q",
+  "RSE",
+  "RET",
+  "SLF",
+  "SLOT",
+  "SIM",
+  "TID",
+  "INT",
+  "ARG",
+  "PTH",
+  "TD",
+  "FIX",
+  "ERA",
+  "PD",
+  "PL",
+  "C",
+  "R",
+  "TRY",
+  "FLY",
+  "NPY",
+  "AIR",
+  "RUF",
+]
+
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
